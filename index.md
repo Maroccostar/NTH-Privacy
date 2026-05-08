@@ -28,4 +28,4 @@ All app data can be deleted by removing the app from your device.
 
 ## Contact
 
-your-vasylkhomenko36@gmail.com
+vasylkhomenko36@gmail.com
